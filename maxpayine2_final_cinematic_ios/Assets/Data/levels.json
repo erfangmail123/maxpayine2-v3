@@ -1,0 +1,355 @@
+{
+  "levels": [
+    {
+      "levelID": "01_rain_street",
+      "title": "تیر در باران",
+      "description": "عبور از اسکله و یافتن سرنخ قتل.",
+      "sceneName": "RainStreetScene",
+      "music": "rain_theme",
+      "enableBulletTime": true,
+      "playerStart": {
+        "x": 10,
+        "y": 0,
+        "z": -5
+      },
+      "waves": [
+        {
+          "waveName": "scout_cops",
+          "delay": 0,
+          "groups": [
+            {
+              "enemy": "thug",
+              "count": 4,
+              "rate": 1
+            }
+          ]
+        },
+        {
+          "waveName": "heavies",
+          "delay": 8,
+          "groups": [
+            {
+              "enemy": "heavy",
+              "count": 2,
+              "rate": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "levelID": "02_mansion",
+      "title": "خانه متروکه",
+      "description": "جستجو برای مدارک در عمارت تاریک.",
+      "sceneName": "AbandonedMansionScene",
+      "music": "mansion_theme",
+      "enableBulletTime": true,
+      "playerStart": {
+        "x": 0,
+        "y": 1,
+        "z": 0
+      },
+      "waves": [
+        {
+          "waveName": "shadows",
+          "delay": 0,
+          "groups": [
+            {
+              "enemy": "shadow",
+              "count": 3,
+              "rate": 0.7
+            }
+          ]
+        },
+        {
+          "waveName": "mutant",
+          "delay": 10,
+          "groups": [
+            {
+              "enemy": "mutant",
+              "count": 1,
+              "rate": 0.2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "levelID": "03_casino",
+      "title": "کازینو خون",
+      "description": "نفوذ در مهمانی مافیایی و پیدا کردن رئیس.",
+      "sceneName": "CasinoScene",
+      "music": "casino_theme",
+      "enableBulletTime": false,
+      "playerStart": {
+        "x": 5,
+        "y": 0,
+        "z": -2
+      },
+      "waves": [
+        {
+          "waveName": "guards",
+          "delay": 2,
+          "groups": [
+            {
+              "enemy": "guard",
+              "count": 6,
+              "rate": 1.2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "levelID": "04_subway",
+      "title": "تعقیب در مترو",
+      "description": "دنبال کردن فراری در قطار در حال حرکت.",
+      "sceneName": "SubwayScene",
+      "music": "subway_theme",
+      "enableBulletTime": true,
+      "playerStart": {
+        "x": -8,
+        "y": 0,
+        "z": 2
+      },
+      "waves": [
+        {
+          "waveName": "pursuers",
+          "delay": 0,
+          "groups": [
+            {
+              "enemy": "runner",
+              "count": 5,
+              "rate": 1.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "levelID": "05_broken_mind",
+      "title": "ذهن شکسته",
+      "description": "فرار از کابوس‌های ذهنی و برخورد با خاطرات.",
+      "sceneName": "DreamScene",
+      "music": "dream_theme",
+      "enableBulletTime": false,
+      "playerStart": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "waves": []
+    },
+    {
+      "levelID": "06_rooftop_finale",
+      "title": "پایان در پشت‌بام",
+      "description": "رویارویی نهایی در طوفان و انتخاب سرنوشت.",
+      "sceneName": "RooftopScene",
+      "music": "finale_theme",
+      "enableBulletTime": true,
+      "playerStart": {
+        "x": 2,
+        "y": 20,
+        "z": -3
+      },
+      "waves": [
+        {
+          "waveName": "final_guards",
+          "delay": 0,
+          "groups": [
+            {
+              "enemy": "boss_guard",
+              "count": 8,
+              "rate": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "levelID": "07_warehouse_shootout",
+      "title": "Warehouse Shootout",
+      "description": "An industrial warehouse filled with crates and low lighting — first big firefight.",
+      "sceneName": "WarehouseScene_iOS",
+      "music": "warehouse_theme",
+      "enableBulletTime": true,
+      "playerStart": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "waves": [
+        {
+          "waveName": "entry_guards",
+          "delay": 0,
+          "groups": [
+            {
+              "enemy": "thug",
+              "count": 6,
+              "rate": 1
+            }
+          ]
+        },
+        {
+          "waveName": "reinforcements",
+          "delay": 10,
+          "groups": [
+            {
+              "enemy": "heavy",
+              "count": 2,
+              "rate": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "levelID": "08_rooftop_pursuit",
+      "title": "Rooftop Pursuit",
+      "description": "High-speed rooftop chase across neon-lit rooftop cliffs — precision jumps and slow-motion shots.",
+      "sceneName": "RooftopPursuitScene_iOS",
+      "music": "rooftop_theme",
+      "enableBulletTime": true,
+      "playerStart": {
+        "x": -5,
+        "y": 10,
+        "z": 0
+      },
+      "waves": [
+        {
+          "waveName": "snipers",
+          "delay": 2,
+          "groups": [
+            {
+              "enemy": "sniper",
+              "count": 3,
+              "rate": 0.2
+            }
+          ]
+        },
+        {
+          "waveName": "chasers",
+          "delay": 6,
+          "groups": [
+            {
+              "enemy": "runner",
+              "count": 4,
+              "rate": 1.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "levelID": "09_subway_ambush",
+      "title": "Subway Ambush",
+      "description": "Confined spaces, sudden eruptions of enemies from train doors — very cinematic.",
+      "sceneName": "SubwayAmbushScene_iOS",
+      "music": "subway_theme",
+      "enableBulletTime": true,
+      "playerStart": {
+        "x": 0,
+        "y": -1,
+        "z": 0
+      },
+      "waves": [
+        {
+          "waveName": "platform_wave1",
+          "delay": 0,
+          "groups": [
+            {
+              "enemy": "thug",
+              "count": 5,
+              "rate": 1.2
+            }
+          ]
+        },
+        {
+          "waveName": "train_swarm",
+          "delay": 8,
+          "groups": [
+            {
+              "enemy": "mutant",
+              "count": 2,
+              "rate": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "levelID": "10_hotel_raid",
+      "title": "Hotel Raid",
+      "description": "Stealthy infiltration turns into corridor gunfights — tight spaces, cinematic camera cuts.",
+      "sceneName": "HotelRaidScene_iOS",
+      "music": "hotel_theme",
+      "enableBulletTime": true,
+      "playerStart": {
+        "x": 2,
+        "y": 0,
+        "z": -3
+      },
+      "waves": [
+        {
+          "waveName": "lobby_guards",
+          "delay": 1,
+          "groups": [
+            {
+              "enemy": "guard",
+              "count": 4,
+              "rate": 1
+            }
+          ]
+        },
+        {
+          "waveName": "upper_floor",
+          "delay": 7,
+          "groups": [
+            {
+              "enemy": "shotgunner",
+              "count": 2,
+              "rate": 0.3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "levelID": "11_final_confrontation_lab",
+      "title": "Final Confrontation",
+      "description": "The climactic battle in an industrial lab — smarter boss with scripted phases.",
+      "sceneName": "FinalLabScene_iOS",
+      "music": "finale_theme",
+      "enableBulletTime": true,
+      "playerStart": {
+        "x": 0,
+        "y": 1,
+        "z": 0
+      },
+      "waves": [
+        {
+          "waveName": "lab_guards",
+          "delay": 0,
+          "groups": [
+            {
+              "enemy": "boss_guard",
+              "count": 6,
+              "rate": 0.8
+            }
+          ]
+        },
+        {
+          "waveName": "boss_phase",
+          "delay": 12,
+          "groups": [
+            {
+              "enemy": "boss_core",
+              "count": 1,
+              "rate": 0.1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

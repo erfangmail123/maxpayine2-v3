@@ -1,0 +1,6 @@
+Sample PlayerController wiring:
+- Use the generated Player.prefab (Capsule) which has PlayerControllerThirdPerson.
+- The Editor tool creates FirePoint and assigns it.
+- Attach BulletTimeAdvanced on an empty GameObject in the scene and an AudioSource.
+- Create UI Canvas with VirtualJoystick and MobileUIButton and wire MobileInput.
+- Run 'MaxLike/Generate Placeholder iOS Scenes (ThirdPerson Cinematic)' from the menu to generate scenes & prefabs.
